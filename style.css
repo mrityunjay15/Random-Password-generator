@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+}
+.container {
+    max-width: 400px;
+    margin: 60px auto;
+    background: #fefff5;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+h1 {
+    text-align: center;
+}
+.options label {
+    display: block;
+    margin: 10px 0;
+}
+#password {
+    width: 100%;
+    font-size: 1.2em;
+    margin: 20px 0;
+    text-align: center;
+}
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #000000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #585858;
+}
