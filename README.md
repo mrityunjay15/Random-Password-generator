@@ -5,14 +5,10 @@ This project is a simple and effective Random Password Generator built to help u
 
 ## Features
 
-- Customizable Password Length:
-- Easily choose how long you want your password to be.
-- Character Type Selection:
-- Include lowercase letters, uppercase letters, numbers, and special characters.
-- Instant Generation:
--  Get a strong password with a single click.
-- Copy to Clipboard:
--  Quickly copy the generated password for use.
+- Customizable Password Length: Easily choose how long you want your password to be.
+- Character Type Selection: Include lowercase letters, uppercase letters, numbers, and special characters.
+- Instant Generation: Get a strong password with a single click.
+- Copy to Clipboard: Quickly copy the generated password for use.
 
 ## How It Works
 
